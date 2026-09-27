@@ -58,7 +58,6 @@ bundle.mobile.js.map
 !.yarn/versions
 
 # VSCode
-.vscode/*
 !.vscode/settings.default.json
 !.vscode/extensions.json
 
@@ -116,3 +115,4 @@ storybook-static
 .actualrc.yaml
 .actualrc.yml
 actual.config.js
+config.bat
