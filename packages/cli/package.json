@@ -27,7 +27,7 @@
     "#utils": "./src/utils.ts"
   },
   "scripts": {
-    "build": "vite build",
+    "build": "node init && vite build",
     "test": "vitest --run",
     "typecheck": "tsgo -b"
   },

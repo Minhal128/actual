@@ -74,9 +74,9 @@
     }
   },
   "scripts": {
-    "start": "yarn build && node build/app.js",
-    "start-monitor": "nodemon --exec 'yarn build && node build/app.js' --ignore './build/**/*' --ext 'ts,js' build/app.js",
-    "build": "vite build",
+    "start": "node init && yarn build && node build/app.js",
+    "start-monitor": "node init && nodemon --exec 'yarn build && node build/app.js' --ignore './build/**/*' --ext 'ts,js' build/app.js",
+    "build": "node init && vite build",
     "typecheck": "tsgo -b && tsc-strict",
     "test": "NODE_ENV=test NODE_OPTIONS='--experimental-vm-modules --trace-warnings' vitest --run",
     "db:migrate": "yarn build && cross-env NODE_ENV=development node build/scripts/run-migrations.js up",

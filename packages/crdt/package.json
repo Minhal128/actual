@@ -32,9 +32,9 @@
     }
   },
   "scripts": {
-    "build:node": "vite build",
+    "build:node": "node init && vite build",
     "proto:generate": "./bin/generate-proto",
-    "build": "yarn run build:node && tsgo -b",
+    "build": "node init && yarn run build:node && tsgo -b",
     "test": "vitest --run",
     "typecheck": "tsgo -b"
   },

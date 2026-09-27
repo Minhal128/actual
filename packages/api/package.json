@@ -49,7 +49,7 @@
     }
   },
   "scripts": {
-    "build": "vite build && tsgo --emitDeclarationOnly && vite build --config vite.browser.config.mts",
+    "build": "node init && vite build && tsgo --emitDeclarationOnly && vite build --config vite.browser.config.mts",
     "test": "vitest --run",
     "e2e": "playwright test",
     "typecheck": "tsgo -b && tsc-strict"
