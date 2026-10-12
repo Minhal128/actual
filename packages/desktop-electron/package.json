@@ -7,8 +7,8 @@
   "scripts": {
     "clean": "rm -rf dist",
     "update-client": "bin/update-client",
-    "build": "yarn build:dist && electron-builder",
-    "build:dist": "tsgo && yarn copy-static-assets",
+    "build": "node init && yarn build:dist && electron-builder",
+    "build:dist": "node init && tsgo && yarn copy-static-assets",
     "test": "vitest --run",
     "typecheck": "tsgo -b && tsc-strict",
     "copy-static-assets": "copyfiles --exclude 'build/**/*' **/*.html icons/**/* build/desktop-electron",

@@ -130,11 +130,11 @@
     "#util/*": "./src/util/*.ts"
   },
   "scripts": {
-    "start": "cross-env PORT=3001 vite",
-    "start:browser": "cross-env ./bin/watch-browser",
+    "start": "node init && cross-env PORT=3001 vite",
+    "start:browser": "node init && cross-env ./bin/watch-browser",
     "watch": "cross-env BROWSER=none yarn start",
-    "build": "vite build",
-    "build:browser": "vite build --mode=browser",
+    "build": "node init && vite build",
+    "build:browser": "node init && vite build --mode=browser",
     "generate:i18n": "i18next",
     "test": "vitest --run",
     "validate:theme-catalog": "node --experimental-strip-types bin/validate-theme-catalog.mts",
